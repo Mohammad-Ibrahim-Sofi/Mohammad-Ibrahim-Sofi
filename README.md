@@ -19,7 +19,7 @@
 
 I am a results-driven **Data Analyst** with a strong foundation in transforming raw data into actionable business insights. I specialize in data cleaning, exploratory data analysis, visualization, and statistical modeling to support data-driven decision-making.
 
-- 🔭 Currently working on: **   **
+- 🔭 Currently working on: **HTML & CSS**
 - 🌱 Learning: **Advanced SQL · Machine Learning · Power BI**
 - 💡 Passionate about: **Business Intelligence · Predictive Analytics · Data Storytelling**
 - 📍 Based in: **Jammu & Kashmir, India**

@@ -2,10 +2,10 @@
 <h3 align="center">Data Analyst · Turning Data into Decisions · Insights That Drive Impact</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-URL" target="_blank">
+  <a href="https://linkedin.com/in/mohammad-ibrahim-sofi-6a81b7403" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:YOUR-EMAIL@gmail.com">
+  <a href="mailto:ibiibu520@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://YOUR-PORTFOLIO-LINK.com" target="_blank">
@@ -19,7 +19,7 @@
 
 I am a results-driven **Data Analyst** with a strong foundation in transforming raw data into actionable business insights. I specialize in data cleaning, exploratory data analysis, visualization, and statistical modeling to support data-driven decision-making.
 
-- 🔭 Currently working on: **[Your current project or role]**
+- 🔭 Currently working on: **   **
 - 🌱 Learning: **Advanced SQL · Machine Learning · Power BI**
 - 💡 Passionate about: **Business Intelligence · Predictive Analytics · Data Storytelling**
 - 📍 Based in: **Jammu & Kashmir, India**
@@ -97,21 +97,20 @@ I am a results-driven **Data Analyst** with a strong foundation in transforming 
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=github_dark&hide_border=true" width="48%" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Mohammad-Ibrahim-Sofi&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" width="48%" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Ibrahim-Sofi&layout=compact&theme=github_dark&hide_border=true" width="48%" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-GITHUB-USERNAME&theme=github-dark-blue&hide_border=true" width="60%" alt="Streak Stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohammad Ibrahim Sofi&theme=github-dark-blue&hide_border=true" width="60%" alt="Streak Stats"/>
 </p>
 
 ---
 
 ## Certifications & Education
 
-- 🎓 **[Your Degree]** – [University Name], [Year]
-- 📜 **[Certification Name]** – [Issuer, e.g. Google Data Analytics Certificate] · [Year]
-- 📜 **[Certification Name]** – [Issuer, e.g. Microsoft Power BI] · [Year]
+- 🎓 **[10+2(HSE-II)]** – [Government Boys Higher Secondary School Zadibal], [2026]
+- 📜 **[PYTHON 101 FOR DATA SCIENCE]** – [Cognitive Class,Powered by IBM Developer Skills Network] · [2026]
 
 ---
 
@@ -120,11 +119,11 @@ I am a results-driven **Data Analyst** with a strong foundation in transforming 
 I am actively open to **Data Analyst**, **Business Analyst**, and **BI Analyst** opportunities. Feel free to reach out for collaborations, projects, or professional discussions.
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-URL">
+  <a href="https://linkedin.com/in/mohammad-ibrahim-sofi-6a81b7403">
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="mailto:YOUR-EMAIL@gmail.com">
+  <a href="mailto:ibiibu520@gmail.com">
     <img src="https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
@@ -132,7 +131,7 @@ I am actively open to **Data Analyst**, **Business Analyst**, and **BI Analyst**
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&label=Profile+Views&color=0A66C2&style=flat-square" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=Mohammad-Ibrahim-Sofi&label=Profile+Views&color=0A66C2&style=flat-square" alt="Profile Views"/>
 </p>
 
 <p align="center"><i>"Without data, you're just another person with an opinion." – W. Edwards Deming</i></p>
